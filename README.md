@@ -9,7 +9,7 @@ Prompter lives in the menu bar, has no Dock icon, and is written in Swift using 
 - **Floating overlay** that stays above other windows and follows you across Spaces and full-screen apps.
 - **Click-through lock mode:** the overlay ignores the mouse, so it never gets in the way of the app underneath.
 - **Unlock mode** to drag the overlay into position and resize it from its edges.
-- **Hidden from screen sharing** (best effort; see [Limitations](#limitations)).
+- **Hidden from screen sharing** (best effort; see Limitations)
 - **Global keyboard shortcuts** for play/pause, speed, restart and more, which work while another app is in front.
 - **Built-in script editor** and **plain-text file loading**.
 - **Adjustable** scroll speed, font size and backdrop opacity.
@@ -93,11 +93,11 @@ Settings and the current script are saved automatically and restored on the next
 
 ## Documentation
 
-- [Usage guide](docs/USAGE.md)
-- [Architecture and design notes](docs/ARCHITECTURE.md)
-- [Troubleshooting](docs/TROUBLESHOOTING.md)
-- [Contributing](CONTRIBUTING.md)
-- [Changelog](CHANGELOG.md)
+- [Usage guide]
+- [Architecture and design notes]
+- [Troubleshooting]
+- [Contributing]
+- [Changelog]
 
 ## Roadmap
 
