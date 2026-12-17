@@ -52,7 +52,7 @@ To update, pull the latest source, then run `pkill Prompter && ./build.sh --app`
 3. Press **Option+L** to unlock the overlay, drag it beside your camera, then press **Option+L** again to lock it.
 4. Press **Option+Space** to start or pause.
 
-See [docs/USAGE.md](docs/USAGE.md) for the full guide.
+See [docs/USAGE.md] for the full guide.
 
 ## Keyboard shortcuts
 
@@ -69,7 +69,7 @@ All shortcuts are global and use the Option key.
 | Option+E | Open the script editor |
 | Option+O | Open a `.txt` file |
 
-> **Note:** because these are system-wide, no other app can use these combinations while Prompter is running, and Option+key characters (for example `ø`, `¬`, `®`, `º`) cannot be typed. See [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
+> **Note:** because these are system-wide, no other app can use these combinations while Prompter is running, and Option+key characters (for example `ø`, `¬`, `®`, `º`) cannot be typed. See [docs/TROUBLESHOOTING.md]
 
 ## Settings
 
@@ -110,4 +110,4 @@ Settings and the current script are saved automatically and restored on the next
 
 ## Licence
 
-Released under the [MIT Licence](LICENSE).
+Released under the [MIT Licence]
